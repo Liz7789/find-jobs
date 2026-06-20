@@ -1,0 +1,8 @@
+{
+  "app_id": "cli_xxxxxxxxxxxxxxxx",
+  "app_secret": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "base_app_token": "xxxxxxxxxxxxxxxxxxxxxxxx",
+  "refresh_token": "ur-xxxxxxxxxxxxxxxxxxxxxxxx",
+  "user_access_token": "",
+  "token_expires_at": ""
+}
